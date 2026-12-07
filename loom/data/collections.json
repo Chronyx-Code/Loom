@@ -1,0 +1,93 @@
+{
+  "collections": [
+    {
+      "id": "essentials",
+      "title": "Essentials",
+      "icon": "◆",
+      "tagline": "The small tools you reach for every day.",
+      "accent": "#7ebae4",
+      "attrs": [
+        "git", "curl", "wget", "jq", "yq", "ripgrep", "fd", "bat", "eza", "fzf",
+        "zoxide", "htop", "btop", "fastfetch", "neovim", "tmux", "starship",
+        "direnv", "just", "tree", "unzip", "file"
+      ]
+    },
+    {
+      "id": "development",
+      "title": "Development",
+      "icon": "⚒",
+      "tagline": "Editors, toolchains, and containers.",
+      "accent": "#a78bfa",
+      "attrs": [
+        "vscode", "helix", "zed-editor", "git", "gh", "lazygit", "gcc", "clang",
+        "cmake", "ninja", "nodejs", "python3", "uv", "go", "rustup", "cargo",
+        "pnpm", "bun", "deno", "docker", "podman", "kubectl", "helm", "terraform",
+        "sqlite", "postgresql", "redis"
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Media",
+      "icon": "▶",
+      "tagline": "Browsers, players, and creative studios.",
+      "accent": "#e5b567",
+      "attrs": [
+        "firefox", "chromium", "brave", "mpv", "vlc", "obs-studio", "gimp",
+        "inkscape", "kdenlive", "audacity", "spotify", "discord", "obsidian",
+        "thunderbird", "qbittorrent", "yt-dlp", "ffmpeg", "blender"
+      ]
+    },
+    {
+      "id": "desktop",
+      "title": "Desktop",
+      "icon": "▦",
+      "tagline": "Documents, notes, sync, and recovery.",
+      "accent": "#7ce3b1",
+      "attrs": [
+        "libreoffice", "onlyoffice-desktopeditors", "obsidian", "logseq",
+        "joplin-desktop", "syncthing", "keepassxc", "bitwarden-desktop",
+        "gparted", "timeshift", "remmina", "gnome-boxes"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "icon": "⚑",
+      "tagline": "Audit, encrypt, and keep secrets safe.",
+      "accent": "#f07f8a",
+      "attrs": [
+        "keepassxc", "bitwarden-desktop", "wireshark", "nmap", "hashcat", "john",
+        "age", "sops", "gnupg", "openssl", "tor-browser", "veracrypt", "rkhunter"
+      ]
+    },
+    {
+      "id": "gaming",
+      "title": "Gaming",
+      "icon": "✦",
+      "tagline": "Launchers, compatibility layers, and tools.",
+      "accent": "#f0a6ca",
+      "attrs": [
+        "steam", "lutris", "heroic", "mangohud", "gamemode", "wine",
+        "winetricks", "protonup-ng", "bottles", "prismlauncher"
+      ]
+    }
+  ],
+  "popular": [
+    "firefox", "google-chrome", "chromium", "vscode", "steam", "discord",
+    "spotify", "obsidian", "neovim", "git", "htop", "btop", "alacritty",
+    "kitty", "wezterm", "blender", "gimp", "mpv", "vlc", "yt-dlp", "docker",
+    "podman", "python3", "nodejs", "rustup", "go", "gh", "ripgrep", "fd",
+    "bat", "fzf", "zoxide", "tmux", "zellij", "lazygit", "starship",
+    "fastfetch", "jq", "curl", "wget", "tree", "unzip", "libreoffice",
+    "onlyoffice-desktopeditors", "thunderbird", "brave", "vscodium",
+    "zed-editor", "helix", "obs-studio", "audacity", "kdenlive", "inkscape",
+    "keepassxc", "qbittorrent", "syncthing", "wireguard-tools", "direnv",
+    "just", "uv", "bun", "deno", "helm", "kubectl", "terraform", "gcc",
+    "clang", "cmake", "sqlite", "postgresql", "redis", "vlc", "heroic",
+    "lutris", "mangohud", "gamemode", "wine", "prismlauncher", "bottles"
+  ],
+  "search_examples": [
+    "firefox", "neovim", "python", "nodejs", "docker", "blender", "obsidian",
+    "steam", "ripgrep", "kubectl"
+  ]
+}

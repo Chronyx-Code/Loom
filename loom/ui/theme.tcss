@@ -1,0 +1,1318 @@
+/* loom — warm charcoal, bone text, amber thread.
+ *
+ * Colour tokens live in loom/ui/palette.py and are exposed to CSS as
+ * $loom-* variables through the Textual theme.
+ */
+
+Screen {
+    background: $loom-bg;
+    color: $loom-text;
+}
+
+* {
+    scrollbar-background: $loom-scrollbar-bg;
+    scrollbar-color: $loom-scrollbar;
+    scrollbar-color-hover: $loom-scrollbar-hover;
+    scrollbar-color-active: $loom-accent;
+}
+
+/* ── Top bar ─────────────────────────────────────────────────────────── */
+
+#topbar {
+    height: 2;
+    padding: 0 1;
+    background: $loom-chrome;
+    border-bottom: solid $loom-border;
+    align-vertical: middle;
+}
+
+#topbar.narrow #channel-pill {
+    display: none;
+}
+
+#topbar.narrow #page-title {
+    padding-left: 1;
+}
+
+#brand {
+    width: auto;
+    height: 1;
+    color: $loom-bright;
+    text-style: bold;
+    margin-right: 1;
+}
+
+#page-title {
+    width: 1fr;
+    height: 1;
+    padding-left: 2;
+    color: $loom-muted;
+}
+
+.pill {
+    width: auto;
+    height: 1;
+    padding: 0 1;
+    margin-left: 1;
+    background: $loom-surface-alt;
+    color: $loom-muted;
+}
+
+#channel-pill {
+    background: $loom-chip-bg;
+    color: $loom-chip-text;
+}
+
+#status-pill {
+    background: $loom-success-bg;
+    color: $loom-success;
+}
+
+#status-pill.-offline {
+    background: $loom-error-bg;
+    color: $loom-error;
+}
+
+#status-pill.-demo {
+    background: $loom-warning-bg;
+    color: $loom-warning;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────────────────── */
+
+#sidebar {
+    width: 22;
+    height: 1fr;
+    padding: 1 1 0 1;
+    background: $loom-sidebar;
+    border-right: solid $loom-border;
+}
+
+#sidebar.narrow {
+    width: 20;
+}
+
+#sidebar.narrow #side-foot {
+    display: none;
+}
+
+#sidebar.compact #side-activity-label,
+#sidebar.compact #side-activity {
+    display: none;
+}
+
+#sidebar.rail {
+    width: 6;
+    padding: 1 0 0 0;
+}
+
+#sidebar.rail #side-nav-label,
+#sidebar.rail .side-rule,
+#sidebar.rail #side-stats-label,
+#sidebar.rail #side-stats,
+#sidebar.rail #side-activity-label,
+#sidebar.rail #side-activity,
+#sidebar.rail #side-foot {
+    display: none;
+}
+
+#sidebar.rail #nav > .option-list--option {
+    padding: 0 1;
+}
+
+.eyebrow {
+    height: 1;
+    color: $loom-faint;
+    text-style: bold;
+    padding: 0 1;
+}
+
+#side-nav-label {
+    margin-bottom: 1;
+}
+
+#nav {
+    height: auto;
+    width: 1fr;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+#nav > .option-list--option {
+    height: 1;
+    padding: 0 1;
+    color: $loom-muted;
+}
+
+#nav > .option-list--option-highlighted {
+    background: $loom-selection;
+    color: $loom-bright;
+    text-style: bold;
+}
+
+#nav:focus {
+    border: none;
+    background-tint: transparent;
+}
+
+#nav:focus > .option-list--option-highlighted {
+    background: $loom-selection-focus;
+    color: $loom-bright;
+}
+
+.side-rule {
+    height: 1;
+    color: $loom-border;
+    padding: 0 1;
+}
+
+#side-stats-label {
+    margin-top: 1;
+}
+
+#side-stats {
+    height: auto;
+    color: $loom-text;
+    padding: 0 1;
+}
+
+#side-activity-label {
+    margin-top: 1;
+}
+
+#side-activity {
+    height: auto;
+    color: $loom-muted;
+    padding: 0 1;
+}
+
+#side-flex {
+    height: 1fr;
+}
+
+#side-foot {
+    height: auto;
+    color: $loom-faint;
+    padding: 0 1;
+}
+
+/* ── Footer ──────────────────────────────────────────────────────────── */
+
+#footer {
+    height: 2;
+    padding: 0 1;
+    background: $loom-chrome;
+    border-top: solid $loom-border;
+    align-vertical: middle;
+}
+
+#footer-hints {
+    width: 1fr;
+    height: 1;
+    color: $loom-muted;
+    text-overflow: ellipsis;
+}
+
+#footer-brand {
+    width: auto;
+    height: 1;
+    color: $loom-faint;
+}
+
+#footer.narrow #footer-brand {
+    display: none;
+}
+
+/* ── Pages and panels ────────────────────────────────────────────────── */
+
+#body {
+    width: 1fr;
+    height: 1fr;
+}
+
+#pages {
+    width: 1fr;
+    height: 1fr;
+    background: $loom-bg;
+}
+
+.page {
+    width: 1fr;
+    height: 1fr;
+    padding: 1 2;
+}
+
+.panel {
+    height: auto;
+    padding: 0 1;
+    margin-bottom: 1;
+    background: $loom-surface;
+    border: solid $loom-border;
+}
+
+.section-label {
+    height: 1;
+    padding-left: 1;
+    margin-bottom: 1;
+    color: $loom-muted;
+    text-style: bold;
+}
+
+.package-list {
+    height: 1fr;
+    width: 1fr;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.package-list > .option-list--option {
+    padding: 0 1;
+}
+
+.package-list > .option-list--option-highlighted {
+    background: transparent;
+    color: $loom-text;
+}
+
+.package-list:focus {
+    border: none;
+    background-tint: transparent;
+}
+
+.package-list:focus > .option-list--option-highlighted {
+    background: $loom-selection-focus;
+    color: $loom-bright;
+}
+
+.collection-list {
+    height: 6;
+    width: 1fr;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.collection-list > .option-list--option {
+    height: 1;
+    padding: 0 1;
+}
+
+.collection-list > .option-list--option-highlighted {
+    background: transparent;
+    color: $loom-text;
+}
+
+.collection-list:focus {
+    border: none;
+    background-tint: transparent;
+}
+
+.collection-list:focus > .option-list--option-highlighted {
+    background: $loom-selection-focus;
+}
+
+/* ── Home ────────────────────────────────────────────────────────────── */
+
+#home-page {
+    padding: 1 2;
+}
+
+#hero {
+    height: auto;
+    padding: 1 2 0 2;
+    margin-bottom: 0;
+    background: transparent;
+    border: none;
+}
+
+#hero-wordmark {
+    width: 1fr;
+    height: auto;
+}
+
+#home-main {
+    height: 34;
+}
+
+#popular-panel {
+    width: 1fr;
+    min-width: 30;
+    height: 34;
+}
+
+#home-side {
+    width: 44;
+    height: 34;
+    margin-left: 1;
+}
+
+#popular {
+    height: 1fr;
+}
+
+#new-arrivals {
+    height: 6;
+}
+
+#home-page.narrow #hero {
+    padding: 0 1;
+    margin-bottom: 1;
+}
+
+#home-page.narrow #home-main {
+    height: auto;
+    layout: vertical;
+}
+
+#home-page.narrow #popular-panel {
+    width: 1fr;
+    height: auto;
+}
+
+#home-page.narrow #popular {
+    height: 12;
+}
+
+#home-page.narrow #home-side {
+    width: 1fr;
+    height: auto;
+    margin-left: 0;
+    margin-top: 1;
+}
+
+#daily-panel {
+    height: 12;
+}
+
+#daily {
+    height: auto;
+}
+
+#daily-open {
+    width: 1fr;
+    margin-top: 1;
+}
+
+/* ── Search ──────────────────────────────────────────────────────────── */
+
+#search-page {
+    padding: 1 2;
+}
+
+#search-controls {
+    height: 3;
+}
+
+#search-page.narrow #search-controls {
+    layout: grid;
+    grid-size: 2 2;
+    grid-columns: 1fr 18;
+    grid-rows: 3 3;
+    height: 6;
+}
+
+#search-page.narrow #search-go,
+#search-page.narrow #apps-toggle,
+#search-page.narrow #sort-select {
+    margin-left: 0;
+}
+
+#search-page.narrow #search-meta {
+    height: auto;
+}
+
+#search-input {
+    width: 1fr;
+}
+
+#search-go {
+    margin-left: 1;
+    min-width: 10;
+}
+
+#apps-toggle {
+    margin-left: 1;
+    min-width: 16;
+}
+
+#sort-select {
+    width: 18;
+    margin-left: 1;
+}
+
+#search-meta {
+    height: 1;
+    margin: 1 0 1 1;
+    color: $loom-muted;
+}
+
+#search-body {
+    height: 1fr;
+}
+
+#search-results {
+    height: 1fr;
+}
+
+#search-detail {
+    width: 42;
+    height: 1fr;
+    margin-left: 1;
+}
+
+/* ── New packages ────────────────────────────────────────────────────── */
+
+#new-page {
+    padding: 1 2;
+}
+
+#new-toolbar {
+    height: 3;
+    margin-bottom: 1;
+}
+
+#new-page.narrow #new-toolbar {
+    layout: grid;
+    grid-size: 2 2;
+    grid-columns: 1fr 1fr;
+    grid-rows: auto 3;
+    grid-gutter: 0 1;
+    height: auto;
+}
+
+#new-page.narrow #new-summary {
+    column-span: 2;
+}
+
+#new-page.narrow #new-refresh,
+#new-page.narrow #new-mark-seen {
+    margin-left: 0;
+}
+
+#new-page.narrow #new-meta {
+    height: auto;
+}
+
+#new-summary {
+    width: 1fr;
+    height: auto;
+    content-align-vertical: middle;
+    color: $loom-muted;
+}
+
+#new-refresh {
+    margin-left: 1;
+}
+
+#new-mark-seen {
+    margin-left: 1;
+}
+
+#new-meta {
+    height: 1;
+    margin: 0 0 1 1;
+    color: $loom-faint;
+}
+
+#new-body {
+    height: 1fr;
+}
+
+#new-list {
+    height: 1fr;
+}
+
+#new-detail {
+    width: 42;
+    height: 1fr;
+    margin-left: 1;
+}
+
+/* ── Installed ───────────────────────────────────────────────────────── */
+
+#installed-page {
+    padding: 1 2;
+}
+
+#system-cards {
+    height: 6;
+    margin-bottom: 1;
+}
+
+.stat-card {
+    width: 1fr;
+    height: 6;
+    margin-right: 1;
+    padding: 0 1;
+    background: $loom-surface;
+    border: solid $loom-border;
+}
+
+#installed-toolbar {
+    height: 3;
+    margin-bottom: 1;
+}
+
+#installed-page.narrow #installed-toolbar {
+    layout: grid;
+    grid-size: 2 3;
+    grid-columns: 1fr 1fr;
+    grid-rows: auto 3 3;
+    grid-gutter: 0 1;
+    height: auto;
+}
+
+#installed-page.narrow #installed-summary {
+    column-span: 2;
+}
+
+#installed-page.narrow #installed-upgrade,
+#installed-page.narrow #installed-export,
+#installed-page.narrow #installed-profile,
+#installed-page.narrow #installed-refresh {
+    margin-left: 0;
+}
+
+#installed-page.short #system-cards {
+    display: none;
+}
+
+#installed-summary {
+    width: 1fr;
+    height: auto;
+    content-align-vertical: middle;
+    color: $loom-muted;
+}
+
+#installed-upgrade {
+    margin-left: 1;
+}
+
+#installed-export {
+    margin-left: 1;
+}
+
+#installed-profile {
+    margin-left: 1;
+}
+
+#installed-refresh {
+    margin-left: 1;
+}
+
+#installed-body {
+    height: 1fr;
+}
+
+#installed-list {
+    height: 1fr;
+}
+
+#installed-detail {
+    width: 42;
+    height: 1fr;
+    margin-left: 1;
+}
+
+/* ── Settings ────────────────────────────────────────────────────────── */
+
+#settings-page {
+    padding: 1 2;
+    align-horizontal: center;
+}
+
+.settings-panel {
+    width: 1fr;
+    max-width: 112;
+    height: auto;
+    margin-bottom: 1;
+}
+
+.setting-row {
+    height: 3;
+    align-vertical: middle;
+}
+
+.setting-label {
+    width: 1fr;
+    height: 3;
+    content-align-vertical: middle;
+    color: $loom-text;
+}
+
+.setting-control {
+    width: 34;
+}
+
+#nixos-config-input {
+    width: 48;
+}
+
+#settings-page.narrow .setting-row {
+    height: auto;
+    layout: vertical;
+    align-vertical: middle;
+    margin-bottom: 1;
+}
+
+#settings-page.narrow .setting-label {
+    width: 1fr;
+    height: auto;
+}
+
+#settings-page.narrow .setting-control,
+#settings-page.narrow #nixos-config-input {
+    width: 1fr;
+}
+
+#settings-page.narrow .switch-state {
+    display: none;
+}
+
+#settings-page.narrow .setting-row.setting-actions {
+    height: 3;
+    layout: horizontal;
+    margin-bottom: 0;
+}
+
+#settings-page.narrow .setting-row.setting-actions Button {
+    margin-right: 1;
+}
+
+#settings-page.narrow .setting-row.setting-toggle Switch {
+    margin-top: 0;
+}
+
+.switch-state {
+    width: 4;
+    height: 3;
+    content-align: right middle;
+    color: $loom-faint;
+}
+
+.setting-help {
+    height: auto;
+    color: $loom-faint;
+    margin-bottom: 1;
+}
+
+#settings-save-row {
+    height: 3;
+    margin-top: 1;
+}
+
+#settings-save {
+    min-width: 16;
+}
+
+/* ── Controls ────────────────────────────────────────────────────────── */
+
+Button {
+    height: 3;
+    min-width: 9;
+    padding: 0 2;
+    border: solid $loom-button-border;
+    background: $loom-button-bg;
+    color: $loom-text;
+    text-style: none;
+}
+
+Button:hover {
+    background: $loom-button-hover;
+    border: solid $loom-accent;
+}
+
+Button:focus {
+    background: $loom-button-hover;
+    border: solid $loom-accent;
+}
+
+Button.-primary {
+    background: $loom-primary-bg;
+    border: solid $loom-primary-border;
+    color: $loom-primary-text;
+}
+
+Button.-primary:hover {
+    background: $loom-selection-focus;
+    border: solid $loom-accent-bright;
+}
+
+Button.-success {
+    background: $loom-success-bg;
+    border: solid $loom-success;
+    color: $loom-bright;
+}
+
+Button.-warning {
+    background: $loom-warning-bg;
+    border: solid $loom-warning;
+    color: $loom-bright;
+}
+
+Button.-error {
+    background: $loom-error-bg;
+    border: solid $loom-error;
+    color: $loom-bright;
+}
+
+Button:disabled {
+    opacity: 0.45;
+}
+
+Input {
+    height: 3;
+    padding: 0 1;
+    border: solid $loom-border-strong;
+    background: $loom-input-bg;
+    color: $loom-bright;
+}
+
+Input:focus {
+    border: solid $loom-accent;
+}
+
+Input > .input--placeholder {
+    color: $loom-faint;
+}
+
+Select {
+    height: 3;
+}
+
+SelectCurrent {
+    padding: 0 1;
+    border: solid $loom-border-strong;
+    background: $loom-input-bg;
+    color: $loom-bright;
+}
+
+SelectCurrent:focus {
+    border: solid $loom-accent;
+}
+
+Select > .up-arrow {
+    color: $loom-muted;
+}
+
+SelectOverlay {
+    background: $loom-surface-alt;
+    border: solid $loom-border-strong;
+}
+
+SelectOverlay > .option-list--option-highlighted {
+    background: $loom-selection-focus;
+    color: $loom-bright;
+}
+
+Switch {
+    width: 8;
+    height: 3;
+    border: solid $loom-border-strong;
+    background: $loom-input-bg;
+}
+
+Switch.-on {
+    border: solid $loom-success;
+    background: $loom-success-bg;
+}
+
+Switch > .switch--slider {
+    color: $loom-muted;
+}
+
+Switch.-on > .switch--slider {
+    color: $loom-success;
+}
+
+/* ── Modals ──────────────────────────────────────────────────────────── */
+
+ModalScreen {
+    align: center middle;
+}
+
+.modal {
+    width: 88;
+    max-width: 96%;
+    height: auto;
+    max-height: 92%;
+    background: $loom-surface;
+    border: solid $loom-border-strong;
+}
+
+.modal-wide {
+    width: 104;
+}
+
+.modal-head {
+    height: auto;
+    padding: 1 2;
+    background: $loom-surface-alt;
+    border-bottom: solid $loom-border;
+}
+
+.modal-title {
+    height: auto;
+    color: $loom-bright;
+    text-style: bold;
+}
+
+.modal-subtitle {
+    height: auto;
+    color: $loom-muted;
+}
+
+.modal-scroll {
+    height: auto;
+    max-height: 26;
+    padding: 1 2;
+    background: transparent;
+}
+
+.modal-body {
+    height: auto;
+    padding: 1 2;
+}
+
+.modal-actions {
+    height: 3;
+    padding: 0 2 1 2;
+    align-horizontal: right;
+    align-vertical: middle;
+}
+
+.modal-actions Button {
+    margin-left: 1;
+}
+
+.modal-hint {
+    width: 1fr;
+    height: 1;
+    color: $loom-faint;
+    content-align-vertical: middle;
+}
+
+.detail-body {
+    height: auto;
+    color: $loom-text;
+}
+
+.detail-panel {
+    width: 42;
+    height: 1fr;
+    margin-left: 1;
+    padding: 1 2;
+    overflow-y: auto;
+}
+
+.detail-panel Static {
+    height: auto;
+}
+
+/* ── Install operation ───────────────────────────────────────────────── */
+
+#install-modal {
+    width: 86;
+    overflow-y: auto;
+}
+
+#install-modal.compact {
+    width: 98%;
+    height: 98%;
+    max-height: 98%;
+    overflow-y: hidden;
+}
+
+#install-modal.compact #install-head {
+    padding: 0 1;
+}
+
+#install-modal.compact #install-status,
+#install-modal.compact #install-meter {
+    margin-left: 1;
+    margin-right: 1;
+}
+
+#install-modal.compact .install-log {
+    height: 1fr;
+    min-height: 4;
+    margin: 0 1;
+}
+
+#install-modal.compact #install-actions {
+    padding: 0 1;
+}
+
+#install-head {
+    height: auto;
+}
+
+#install-status {
+    height: auto;
+    margin: 1 2 0 2;
+    color: $loom-text;
+}
+
+#install-meter {
+    height: auto;
+    margin: 1 2;
+}
+
+.install-log {
+    height: 9;
+    margin: 1 2;
+    padding: 0 1;
+    border: solid $loom-border;
+    background: $loom-input-bg;
+    color: $loom-muted;
+    overflow-x: hidden;
+    scrollbar-size-vertical: 1;
+}
+
+#install-actions {
+    height: 3;
+    padding: 0 2 1 2;
+    align-horizontal: right;
+}
+
+#install-actions Button {
+    margin-left: 1;
+}
+
+/* ── System weave ────────────────────────────────────────────────────── */
+
+#weave-prompt,
+#sudo-modal {
+    width: 76;
+}
+
+#weave-packages,
+#weave-note,
+#sudo-note {
+    height: auto;
+}
+
+#weave-note {
+    margin-top: 1;
+    color: $loom-muted;
+}
+
+#sudo-input {
+    margin-bottom: 1;
+}
+
+#sudo-error {
+    height: 1;
+    color: $loom-error;
+}
+
+#weave-modal {
+    width: 92;
+}
+
+#weave-status {
+    height: auto;
+    margin: 1 2 0 2;
+    color: $loom-text;
+}
+
+#weave-meter {
+    height: auto;
+    margin: 1 2;
+}
+
+#weave-actions {
+    height: 3;
+    padding: 0 2 1 2;
+    align-horizontal: right;
+}
+
+#weave-actions Button {
+    margin-left: 1;
+}
+
+#weave-prompt.compact,
+#sudo-modal.compact {
+    height: 92%;
+    overflow-y: hidden;
+}
+
+#weave-prompt.compact .modal-body,
+#sudo-modal.compact .modal-body {
+    height: 1fr;
+    overflow-y: auto;
+}
+
+#weave-prompt.compact .modal-actions Button,
+#sudo-modal.compact .modal-actions Button {
+    padding: 0 1;
+}
+
+#weave-modal.compact {
+    width: 98%;
+    height: 98%;
+    max-height: 98%;
+    overflow-y: hidden;
+}
+
+#weave-modal.compact #weave-head {
+    padding: 0 1;
+}
+
+#weave-modal.compact #weave-status,
+#weave-modal.compact #weave-meter {
+    margin-left: 1;
+    margin-right: 1;
+}
+
+#weave-modal.compact .install-log {
+    height: 1fr;
+    min-height: 4;
+    margin: 0 1;
+}
+
+#weave-modal.compact #weave-actions {
+    padding: 0 1;
+}
+
+/* ── Queue and collections ───────────────────────────────────────────── */
+
+#queue-list {
+    height: 12;
+    margin: 1 2;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+#queue-modal.compact {
+    height: 92%;
+}
+
+#queue-modal.compact #queue-list {
+    height: 1fr;
+    min-height: 3;
+}
+
+#queue-modal.compact .modal-actions Button,
+#collection-modal.compact .modal-actions Button {
+    padding: 0 1;
+}
+
+#collection-status {
+    height: auto;
+    margin: 1 2 0 2;
+    color: $loom-muted;
+}
+
+#collection-list {
+    height: 14;
+    margin: 1 2;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+#collection-modal.compact {
+    height: 92%;
+}
+
+#collection-modal.compact #collection-list {
+    height: 1fr;
+    min-height: 3;
+}
+
+#export-modal.compact {
+    height: 92%;
+}
+
+#export-modal.compact .modal-scroll {
+    height: 1fr;
+    max-height: 100%;
+}
+
+#export-modal.compact .modal-actions Button {
+    padding: 0 1;
+}
+
+#help-modal.compact {
+    height: 92%;
+}
+
+#help-modal.compact .modal-scroll {
+    height: 1fr;
+    max-height: 100%;
+}
+
+#help-modal.compact .modal-actions Button {
+    padding: 0 1;
+}
+
+#detail-modal.compact,
+#installed-card.compact {
+    height: 92%;
+}
+
+#detail-modal.compact .modal-scroll,
+#installed-card.compact .modal-scroll {
+    height: 1fr;
+    max-height: 100%;
+}
+
+#detail-modal.compact .modal-actions Button,
+#installed-card.compact .modal-actions Button {
+    padding: 0 1;
+}
+
+/* ── Loom profile ────────────────────────────────────────────────────── */
+
+#profile-modal {
+    width: 90;
+}
+
+#profile-modal .profile-path-row {
+    height: 3;
+    margin-bottom: 1;
+}
+
+#profile-modal #profile-path {
+    width: 1fr;
+    margin-bottom: 0;
+}
+
+#profile-modal #profile-browse {
+    width: 18;
+    margin-left: 1;
+}
+
+#profile-modal.compact {
+    width: 98%;
+    height: auto;
+    max-height: 96%;
+}
+
+#profile-modal.compact .modal-head {
+    padding: 0 1;
+}
+
+#profile-modal.compact #profile-browse {
+    width: 18;
+    padding: 0 1;
+}
+
+#profile-modal.compact .modal-scroll {
+    max-height: 12;
+    padding: 0 1;
+}
+
+#profile-modal.compact .modal-actions Button {
+    margin-left: 1;
+    padding: 0 1;
+}
+
+/* ── Path picker ─────────────────────────────────────────────────────── */
+
+#picker-modal {
+    width: 84;
+    height: 80%;
+    max-height: 30;
+}
+
+#picker-modal #picker-path {
+    height: 1;
+    margin-top: 1;
+    text-overflow: ellipsis;
+}
+
+#picker-modal #picker-list {
+    height: 1fr;
+    min-height: 6;
+    margin: 0 2;
+}
+
+#picker-status {
+    height: 1;
+    margin-bottom: 1;
+    padding: 0 2;
+    color: $loom-faint;
+    text-overflow: ellipsis;
+}
+
+#picker-save-row {
+    height: auto;
+    padding: 0 2 1 2;
+}
+
+#picker-save-row #picker-name {
+    margin-bottom: 0;
+}
+
+#picker-modal.compact {
+    width: 98%;
+    height: 92%;
+    max-height: 96%;
+}
+
+#picker-modal.compact .modal-head {
+    padding: 0 1;
+}
+
+#picker-modal.compact #picker-path {
+    margin-top: 0;
+}
+
+#picker-modal.compact #picker-list {
+    margin: 0 1;
+}
+
+#picker-modal.compact #picker-status {
+    padding: 0 1;
+}
+
+#picker-modal.compact #picker-save-row {
+    padding: 0 1 1 1;
+}
+
+#picker-modal.compact .modal-actions Button {
+    margin-left: 1;
+    padding: 0 1;
+}
+
+/* ── Help ────────────────────────────────────────────────────────────── */
+
+#help-body {
+    height: auto;
+    padding: 1 2;
+}
+
+#help-grid {
+    height: auto;
+    padding: 0 1;
+}
+
+.help-section {
+    height: 1;
+    margin-top: 1;
+    color: $loom-accent;
+    text-style: bold;
+}
+
+.help-line {
+    height: 1;
+    color: $loom-muted;
+}
+
+/* ── Toasts ──────────────────────────────────────────────────────────── */
+
+Toast {
+    background: $loom-surface-alt;
+    border: solid $loom-border-strong;
+    color: $loom-text;
+}
+
+Toast .toast--title {
+    color: $loom-accent;
+    text-style: bold;
+}
